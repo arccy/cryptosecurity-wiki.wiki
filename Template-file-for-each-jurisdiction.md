@@ -31,3 +31,7 @@ For example, is the security a fund.
 **5. Advisers**
 
 Names and contact information for law firms and regulatory consultants active in the region.
+
+**6. References and Further Reading**
+
+Links to documents and resources that may be helpful.
