@@ -12,7 +12,7 @@ Please see the [Index Page](https://github.com/arccy/cryptosecurity-wiki/wiki/In
 
 Each file is structured in the same way: covering the definition of a security in that jurisdiction; a summary of implications for a security; the regulator and legal contacts.
 
-Please see the [Template File Structure](https://github.com/arccy/cryptosecurity-wiki/wiki/Master-file-for-each-jurisdiction)
+Please see the [Template File Structure](https://github.com/arccy/cryptosecurity-wiki/wiki/Template-file-for-each-jurisdiction)
 
 
 ### Risks and warnings
