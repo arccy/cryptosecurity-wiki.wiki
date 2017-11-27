@@ -2,13 +2,19 @@ Please note: this is a placeholder example file - needs updating...
 
 ### 1. Jurisdiction overview
 
-1a. Regulator(s) SEC, Finra etc
+1a. Regulator(s)
 
-1b. Passporting No
+SEC, Finra etc
+
+1b. Passporting
+
+No
 
 ### 2. What constitutes a security
 
-2a. Definition Howey test...
+2a. Definition
+
+Howey test...
 
 A description of how a security is defined, with links to guidance notes from regulators.
 
