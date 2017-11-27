@@ -2,7 +2,7 @@ This is the jurisdiction master template file. It sets out the areas to be cover
 
 Please make suggestions to the content structure.
 
-**1. Jurisdiction overview**
+**1. Overview**
 
 * 1a. Who is the regulator(s): which bodies have oversight for securities; and what are their contact details
 * 1b. Passporting: Does the jurisdiction have passporting agreements with other countries
