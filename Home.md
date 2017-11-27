@@ -8,6 +8,8 @@ This repository is to assist anyone looking to create, promote, regulate, broker
 
 Each jurisdiction has its own file.
 
+Please the [Index Page](https://github.com/arccy/cryptosecurity-wiki/wiki/Index-of-Countries) to access the analysis for each jurisdiction, and which jurisdictions still need work.
+
 Each file is structured in the same way: covering the definition of a security in that jurisdiction; a summary of implications for a security; the regulator and legal contacts.
 
 Please see the [Master File Structure](https://github.com/arccy/cryptosecurity-wiki/wiki/Master-file-for-each-jurisdiction)
