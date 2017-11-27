@@ -193,7 +193,7 @@ This list contains links to the jurisdictions with live cryptosecurity wiki page
 * Uganda
 * Ukraine 
 * United Arab Emirates
-* United States of America (USA)
+* [United States of America (USA)](https://github.com/arccy/cryptosecurity-wiki/wiki/United-States)
 * Uruguay 
 * Uzbekistan
 * Venezuela
