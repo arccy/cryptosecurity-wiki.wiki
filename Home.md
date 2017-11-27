@@ -24,4 +24,4 @@ Nothing in this repository should be construed as advice, and users agree that t
 * Lawyer(s) to contribute disclosure text 
 * Create an overview file 
 * Agree master file structure for jurisdictions
-* Create a file for each jurisdiction - see the [Index Page](https://github.com/arccy/cryptosecurity-wiki/wiki/Index-of-Countries) for details
+* Create a file for each jurisdiction - see the [Index of Jurisdictions](https://github.com/arccy/cryptosecurity-wiki/wiki/Index-of-Jurisdictions) for details
