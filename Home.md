@@ -19,9 +19,14 @@ Please see the [Template File Structure](https://github.com/arccy/cryptosecurity
 
 Nothing in this repository should be construed as advice, and users agree that they use the information contained herein at their own risk. Information may be incomplete, inaccurate and out of date.
 
+
+You should not rely on this wiki as legal advice. It is designed for general informational purposes only, as a guide to certain of the conceptual considerations. You should seek advice from your own legal counsel, who is familiar with the particular facts and circumstances of what you intend and can give you tailored advice. This wiki is provided “as is” with no representations, warranties or obligations to update, although we reserve the right to modify or change this wiki from time to time, and it may be amended by others. 
+
+No attorney-client relationship or privilege is created, nor is this intended to be attorney advertising in any jurisdiction.
+
+
 ### To-do
 
-* Lawyer(s) to contribute disclosure text 
 * Create an overview file 
 * Agree master file structure for jurisdictions
 * Create a file for each jurisdiction - see the [Index of Jurisdictions](https://github.com/arccy/cryptosecurity-wiki/wiki/Index-of-Jurisdictions) for details
