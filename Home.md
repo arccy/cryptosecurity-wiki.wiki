@@ -30,3 +30,13 @@ No attorney-client relationship or privilege is created, nor is this intended to
 * Create an overview file 
 * Agree master file structure for jurisdictions
 * Create a file for each jurisdiction - see the [Index of Jurisdictions](https://github.com/arccy/cryptosecurity-wiki/wiki/Index-of-Jurisdictions) for details
+
+### How to contribute
+
+1. Create a Github account
+2. Request to become an author for the Cryptosecurity wiki
+3. Create a page for your chosen jurisdiction
+4. When ready, publish the page
+5. Send an email to hello@arccy.org and we will update the index file
+
+If you'd like to become a co-maintainter, please contact hello@arccy.org
