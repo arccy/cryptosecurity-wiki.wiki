@@ -1,3 +1,5 @@
+![](https://www.arccy.org//sites/default/files/page_section/content_header_panel/hero-resource-centre-page-header-dark%402x_0_0.jpg)
+
 # A wiki for cryptosecurity regulations.
 
 ### Scope
