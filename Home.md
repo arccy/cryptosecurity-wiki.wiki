@@ -41,4 +41,4 @@ No attorney-client relationship or privilege is created, nor is this intended to
 4. When ready, publish the page
 5. Send an email to hello@arccy.org and we will update the index file
 
-If you'd like to become a co-maintainter, please contact hello@arccy.org
+If you'd like to become a co-maintainer, please contact hello@arccy.org
